@@ -8,16 +8,19 @@ Slow-thinking reasoning models often overthink by looping into redundant verific
 
 ![AES method overview](assets/aes-method.png)
 
-## Main results
-
-![Results on mathematical reasoning benchmarks](assets/results-math.png)
-
-![Results on competition math and out-of-domain benchmarks](assets/results-hard-ood.png)
-
-## Installation
+## Installation for inference and evaluation
 
 ```bash
 pip install vllm transformers datasets sympy math-verify latex2sympy2-extended
+```
+
+## Training
+
+Train DeepSeek-R1-Distill-Qwen-1.5B on DAPO-Math-17k (Python 3.10, CUDA 12.8):
+
+```bash
+pip install -r requirements.txt
+bash scripts/train.sh
 ```
 
 ## Inference
